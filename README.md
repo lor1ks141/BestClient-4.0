@@ -510,6 +510,7 @@ Some BestClient features were adapted from other DDNet client forks:
 - **RushieClient** ([RushieClient/RushieClient-ddnet](https://github.com/RushieClient/RushieClient-ddnet)) — Chat Filter, Edge Info, Find Teleport, Find Finish
 
 ## License
+Build test
 
 BestClient-authored code is released under the **[MIT License](LICENSE)**.
 
